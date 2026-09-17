@@ -8,6 +8,8 @@ This project models a simplified employee management system using related tables
 
 The database was designed to demonstrate how structured relational data can be queried to answer common workforce and organizational questions.
 
+<img width="1000" alt="SQL Employee Database Schema" src="https://github.com/user-attachments/assets/d3577a94-bd46-46ba-a9b5-02e4160375c8" />
+
 ## Database Architecture
 
 The database contains five primary tables:
@@ -17,9 +19,6 @@ The database contains five primary tables:
 * 💼 **Jobs** — job and position information
 * 🔗 **Employee Assignment** — employee-to-job and department relationships
 * 💰 **Salaries** — employee compensation data
-
-<img width="2379" height="152" alt="mermaid-diagram (19)" src="https://github.com/user-attachments/assets/d3577a94-bd46-46ba-a9b5-02e4160375c8" />
-
 
 ## Data Flow
 
